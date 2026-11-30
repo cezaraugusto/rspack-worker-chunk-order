@@ -1,0 +1,11 @@
+{
+  "name": "rspack-worker-chunk-order",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node repro.mjs"
+  },
+  "devDependencies": {
+    "@rspack/core": "2.3.3"
+  }
+}
